@@ -1,0 +1,1 @@
+import{c as s}from"./supabase-DkS1Rjbo.js";const e="https://gkmdybsastzhfekuaino.supabase.co",t="sb_publishable_P84nMhUfUd9KlUNOselzbw_lw6a9dl-",o=s(e,t,{auth:{autoRefreshToken:!0,persistSession:!0,detectSessionInUrl:!0}});export{o as supabase};
